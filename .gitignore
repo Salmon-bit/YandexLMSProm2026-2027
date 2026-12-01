@@ -1,7 +1,3 @@
-.venv
+./*
+!*lms*
 *__pycache__*
-*.pyc
-dist
-build
-*.spec
-*lms*
